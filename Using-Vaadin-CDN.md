@@ -6,7 +6,7 @@ To use this feature there are a few requirements you need to be aware of before 
 2. Your widgetset can only contain addons provided by the Vaadin directory or Maven central. 
 3. You cannot have custom client side widgets inside your application. The CDN needs to have access to all client side logic when building the widgetset.
 
-Once you have ensure that then the only thing you need to do is to add the following to your build.gradle:
+Once you have ensured that the above requirements are met, then the only thing you need to do is to add the following to your build.gradle:
 ```
 vaadinCompile.widgetsetCDN = true
 ```
