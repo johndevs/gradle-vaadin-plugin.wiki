@@ -1,4 +1,6 @@
-You can optimize how the widgetset client side implementations are loaded in the page by using a custom _Widgetset Generator_ (or in client side terms _ConnectorBundleLoaderFactory_). For a better description of the different modes have a look at [https://vaadin.com/wiki/-/wiki/Main/Optimizing+the+Widget+Set](https://vaadin.com/wiki/-/wiki/Main/Optimizing+the+Widget+Set) (**Ignore anything in that article related to changing the widgetset xml file, the plugin will manage that for you!**)
+You can optimize how the widgetset client side implementations are loaded in the page by using a custom _Widgetset Generator_ (or in client side terms _ConnectorBundleLoaderFactory_). 
+
+For a better description of the different modes have a look at [https://vaadin.com/wiki/-/wiki/Main/Optimizing+the+Widget+Set](https://vaadin.com/wiki/-/wiki/Main/Optimizing+the+Widget+Set) (**Ignore anything in that article related to changing the widgetset xml file, the plugin will manage that for you!**)
 
 To use a custom widgetset generator add the following snippet to your build.gradle:
 
@@ -9,7 +11,9 @@ vaadinCompile {
 }
 ```
 
-Then run ``gradle vaadinCreateWidgetsetGenerator`` to generate the generator file. It will look something like this:
+Then run ``gradle vaadinCreateWidgetsetGenerator`` to generate the generator file. 
+
+It will look something like this:
 ```java
 public class MyWidgetsetGenerator extends
         ConnectorBundleLoaderFactory {
@@ -56,3 +60,5 @@ public class MyWidgetsetGenerator extends
 }
 ```
 Now you can modify that generated class to load your widgets with your desired loading strategies.
+
+The next time you run the build the widgetset generator will automatically be included in the widgetset and your widgets will be loaded with your strategy.
