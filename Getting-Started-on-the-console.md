@@ -16,7 +16,9 @@ If you are on **Ubuntu** there is an excellent ppa available that will always pr
 	sudo apt-get install gradle
 ```
 
-For other distributions the safest way is to download the distributable directly from gradle.org and put in the the PATH of your system. The latest release can always be found at https://gradle.org/gradle-download/
+Another alternative is to use [SDKMAN!](http://sdkman.io/) to install gradle. Look at the website for further instructions of how to install. After you have installed it, you can issue ``sdk install gradle`` to get the latest version of gradle.
+
+If no other option works for you then you can always download the distributable directly from gradle.org and put in the the PATH of your system. The latest release can always be found at https://gradle.org/gradle-download/
 
 ### Windows
 There is not installer for Gradle on Windows so you will have to download the Gradle distribution from https://gradle.org/gradle-download/ and put Gradle on your PATH. 
