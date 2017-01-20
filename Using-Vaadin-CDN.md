@@ -11,4 +11,28 @@ Once you have ensured that the above requirements are met, then the only thing y
 vaadinCompile.widgetsetCDN = true
 ```
 
-That is it!
+### Handling proxies
+If you are behind a proxy you need to enable using proxy with the CDN. To do that you need to add the following to your build.gradle:
+```groovy
+vaadinCompile {
+    widgetsetCDNConfig {
+        proxyEnabled true
+    }
+}
+```
+By default the default proxy system properties will be used. If however you want to configure them manually in the build you can also do that by adding the following:
+```groovy
+vaadinCompile {   
+    widgetsetCDNConfig {                   
+        proxyHost '<hostname>'
+        proxyScheme 'http'
+        proxyPort <port>
+    }
+}
+```
+Finally, if your proxy needs authentication, you can access configure the authentication using:
+```groovy
+vaadinCompile.widgetsetCDNConfig.proxyAuth
+```
+It returns a ``groovyx.net.http.AuthConfig`` you can configure. For more information see [AuthConfig javadoc](http://javadox.com/org.codehaus.groovy.modules.http-builder/http-builder/0.6/groovyx/net/http/AuthConfig.html).
+
