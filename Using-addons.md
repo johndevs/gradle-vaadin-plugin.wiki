@@ -59,3 +59,7 @@ If you are using *Vaadin 7.7.0+* the widgetset will automatically be detected wh
 ## Addons with custom themes
 
 Some addons might also include a custom SASS theme. The plugin will automatically detect this and add the necessary imports into the project theme (the *addons.scss* file will be updated in your theme).
+
+## Addons with third-party GWT dependencies on Windows
+
+The plugin does not support using addons which have dependencies to third-party GWT libraries that does not have the 'Vaadin-Widgetset' attribute in the JAR Manifest on Windows. This restriction is due to how the classpath restrictions on Windows are handled. To work-around this restriction you can try to set ``vaadin.useClassPathJar = false`` but **do note** that then you might hit into issues with a too long classpath.
