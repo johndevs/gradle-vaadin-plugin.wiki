@@ -13,8 +13,6 @@ vaadin {
 }
 ```
 
-An example gradle build file with illustrating many of the configuration settings can be found [here](https://gist.github.com/johndevs/11184881)
-
 ## Main configuration
 * ``vaadin.version`` - Vaadin version. Defaults to latest Vaadin 7
 * ``vaadin.manageDependencies`` - Should the plugin manage the Vaadin depencies for you. Default is true.
