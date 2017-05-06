@@ -125,7 +125,6 @@ Run Super Development Mode for easier client widget development.
 ### Configurations
 * ``noserver`` - Should the internal server be used. Default *false*.
 * ``bindAddress`` - To what host or ip should development mode bind itself to. By default *localhost*.
-* ``codeServerPort`` - To what port should development mode bind itself to. By default *9997*.
 * ``extraArgs`` - Extra arguments passed to the code server. By default *none*.
 * ``logLevel`` - The log level. Possible levels NONE,DEBUG,TRACE,INFO. By default *INFO*.
 * ``server`` - Application server to use. Possible application servers are 'payara', 'jetty'. Default is *payara*.
