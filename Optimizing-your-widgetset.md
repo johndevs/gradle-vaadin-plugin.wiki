@@ -6,7 +6,7 @@ To use a custom widgetset generator add the following snippet to your build.grad
 
 ```gradle
 vaadinCompile {
-    widgetset 'com.example.MyWidgetset'
+    widgetset 'com.example.DefaultWidgetset' //Must use DefaultWidgetset
     widgetsetGenerator 'com.example.MyWidgetsetGenerator' //Optional: Must be outside of your client package!
 }
 ```
