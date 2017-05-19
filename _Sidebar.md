@@ -17,5 +17,6 @@
     1. [[Compiling theme with Compass or libSass]]
     1. [[Using Vaadin CDN]] 
     1. [[Building addons]]
+    1. [[Proxy settings]]
 1. [[Plugin development]]
     1. [[Snapshot builds]]
