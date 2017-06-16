@@ -9,7 +9,7 @@ To create a new groovy project you need to do the following:
     ```
     plugins {
         id 'groovy'
-        id 'com.devsoap.plugin.vaadin' version "1.2.0.alpha2"    
+        id 'com.devsoap.plugin.vaadin' version "1.2.0"    
     }
     ```
 1. Add the compile and runtime dependency to Groovy

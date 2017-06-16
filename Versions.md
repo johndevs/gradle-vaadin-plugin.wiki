@@ -11,5 +11,5 @@
 | 0.11.x |   3.x  |     7    |    8   |  9.3   |  4.1*  | 3.1     | Payara as web server, dependencies as defaultDependencies, Support for parallel execution of tasks, Compass SASS compiler support |
 | 1.0.x  |   3.x  |     7    |    8   |  9.3   |  4.1   | 3.1     | First stable release!                                                                                                             |
 | 1.1.x  |   3.x  |    7,8   |    8   |  9.3   |  4.1   | 3.1     | Vaadin 8 support and improved Vaadin cloud compilation support.                                                                   |
-| 1.2.x  |   3.x  |    7,8   |    8   |  9.4   |  4.1   | 3.1     | Spring Boot support, LibSass support                                                                                              |
+| 1.2.x  |   4.x  |    7,8   |    8   |  9.4   |  4.1   | 3.1     | Spring Boot, LibSass, Gradle build cache, Kotlin support.                                                                                              |
 \* Payara becomes the default server for vaadinRun.

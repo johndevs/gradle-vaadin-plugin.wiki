@@ -31,9 +31,9 @@ Now, all that remains is making this project a Vaadin project.
 Unfortunately before we can configure the Vaadin project we need to update the Gradle version for the project since Intellij ships with an old version of the Gradle wrapper which the Vaadin plugin cannot use. To do that, open up **build.gradle** and add the following to configure the *Gradle Wrapper* version:
 
 ```gradle
-// Vaadin plugin requires Gradle 3.0+
+// Vaadin plugin requires Gradle 4.0+
 task wrapper(type: Wrapper) {
-	gradleVersion = '3.0'
+	gradleVersion = '4.0'
 }
 ```
 
