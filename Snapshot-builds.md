@@ -1,1 +1,1 @@
-Snapshot builds are no longer available.
+For Gradle Vaadin plugin 1.2 pre-release builds see https://plugins.gradle.org/plugin/com.devsoap.plugin.vaadin
