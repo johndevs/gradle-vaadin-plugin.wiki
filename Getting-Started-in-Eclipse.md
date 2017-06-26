@@ -22,13 +22,13 @@ After you have created the project there will be some placeholder classes and an
 To make the project a Vaadin project we need to add a Vaadin plugin to our build file. This can be done by adding the following snippet to your **build.gradle**:
 
 ```gradle
-// Tell Gradle to add Vaadin support
 plugins {
+  // Tell Gradle to add Vaadin support
   id 'com.devsoap.plugin.vaadin' version '1.2.0'
+  
+  // Tell Gradle that we are working in eclipse
+  id 'eclipse-wtp'
 }
-
-// Tell Gradle that we are working in eclipse
-apply plugin: 'eclipse-wtp'
 ```
 Once you have done that and you have saved the file press the <img alt="Refresh tasks button" src="images/buildship-refresh-button.png" /> -button in the *Gradle Tasks** view to refresh the tasks of the project. After it has run you should see many more task categories listed in the *Gradle Tasks* view, among the important ones being the ide and the vaadin categories.
 
