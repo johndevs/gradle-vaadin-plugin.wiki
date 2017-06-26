@@ -1,0 +1,21 @@
+The plugin supports Kotlin projects natively. 
+
+To get started first follow the Getting Started guides to download Gradle and setup the IDE. 
+
+To create a new groovy project you need to do the following:
+
+1.  Create a new project with an empty build.gradle
+1.  Apply the needed plugins
+    ```
+    plugins {
+        id "org.jetbrains.kotlin.jvm" version "1.1.2-2"
+        id 'com.devsoap.plugin.vaadin' version "1.2.0"    
+    }
+    ```
+1. Add the compile and runtime dependency to Kotlin
+    ```
+    dependencies {
+        compile "org.jetbrains.kotlin:kotlin-stdlib:1.1.2-2"
+    }
+    ```
+1. Run the ``vaadinCreateProject`` task to create a Kotlin Vaadin project.

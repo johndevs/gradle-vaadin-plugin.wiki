@@ -1,31 +1,69 @@
 # Configuration
 
-The configuration settings detailed below are specified by providing appropriately named closures in the build.gradle configuration file. For example
-
-```
+## Main configuration
+```groovy
+/*
+ * Main Vaadin plugin configuration
+ */ 
 vaadin {
-    version '7.7.3'
+
+    /**
+     * Vaadin version. Defaults to latest Vaadin 8
+     */
+    version '8.1.0' 
     
-    addon {
-      title 'Spinning Wheel'
-      author 'Johnny Appleseed'
-    }
+    /**
+     * Should the plugin handle the Vaadin dependencies.
+     */
+    manageDependencies true   //Should the plugin manage the Vaadin depencies for you. Default is true.
+
+    /**
+     * Should the plugin add repositories such as maven central and vaadin addons to the project. 
+     */
+    manageRepositories true
+    
+    /**
+     * Defines the main source set where all source files will be generated.
+     */
+    mainSourceSet sourceSets.main.java
+
+    /**
+     * Should Push dependencies and support be added to the project.  
+     */
+    push true
+    
+    /**
+     * Output server logs to console instead of to file. Might be useful while developing.
+     */ 
+    logToConsole false
 }
 ```
 
-## Main configuration
-* ``vaadin.version`` - Vaadin version. Defaults to latest Vaadin 7
-* ``vaadin.manageDependencies`` - Should the plugin manage the Vaadin depencies for you. Default is true.
-* ``vaadin.manageRepositories`` - Should the plugin add repositories such as maven central and vaadin addons to the project.  Default is true.
-* ``vaadin.mainSourceSet`` - Defines the main source set where all source files will be generated.
-* ``vaadin.push`` - Should vaadin push be enabled for the application. Default is false.
-* ``vaadin.logToConsole`` - Output server logs to console instead of to file. Default is false.
-
 # Addon configurations
-* ``vaadin.addon.author`` - The author of the Vaadin addon.
-* ``vaadin.addon.license`` - The licence of the Vaadin addon.
-* ``vaadin.addon.title`` - The title for the addon as seen in the Vaadin Directory.
-* ``vaadin.addon.styles`` - An array of paths relative to webroot (eg. '/VAADIN/addons/myaddon/myaddon.scss') where CSS and SCSS files for an addon can be found.
+```groovy
+vaadinAddon {
+    
+    /**
+     * The author of the Vaadin addon.
+     */
+    author '' 
+
+    /**
+     * The licence of the Vaadin addon.
+     */
+    license ''
+    
+    /**
+     * The title for the addon as seen in the Vaadin Directory.
+     */
+    title '' 
+    
+    /**
+     * An array of paths relative to webroot (eg. '/VAADIN/addons/myaddon/myaddon.scss') where CSS and SCSS files for an addon can be found.
+     */  
+    styles [] 
+}
+```
 
 # Plugin tasks
 
@@ -102,71 +140,284 @@ Run Development Mode for easier debugging and development of client widgets.
 Deprecated in favor of **vaadinSuperDevMode**
 
 ### Configurations
-* ``noserver`` - Should the internal server be used. Default *false*.
-* ``bindAddress`` - To what host or ip should development mode bind itself to. By default *localhost*.
-* ``codeServerPort`` - To what port should development mode bind itself to. By default *9997*.
-* ``extraArgs`` - Extra arguments passed to the code server. By default *none*.
-* ``logLevel`` - The log level. Possible levels NONE,DEBUG,TRACE,INFO. By default *INFO*.
-* ``server`` - Application server to use. Possible application servers are 'payara', 'jetty'. Default is *payara*.
-* ``debug`` - Should application be run in debug mode. When running in production set this to true. Default is *true*.
-* ``debugPort`` - The port the debugger listens to. Default is 8000.
-* ``jvmArgs`` - Extra jvm args passed to the JVM running the Vaadin application.
-* ``serverRestart`` - Should the server restart after every change. By default *true*.
-* ``serverPort`` - The port the vaadin application should run on. By default 8080.
-* ``themeAutoRecompile`` -  Should theme be recompiled when SCSS file is changes. Default is *true*.
-* ``openInBrowser`` - Should the application be opened in a browser when it has been launched. By defailt *true*.
+```groovy
+vaadinDevMode {
+    
+    /**
+     * Should the internal server be used
+     */
+    noserver false
+    
+    /**
+     * To what host or ip should development mode bind itself to.
+     */
+    bindAddress 'localhost'
+    
+    /**
+     * To what port should development mode bind itself to.
+     */
+    codeServerPort 9997
+    
+    /**
+     * Extra arguments passed to the code server.
+     */
+    extraArgs null
+    
+    /**
+     * The log level. Possible levels NONE,DEBUG,TRACE,INFO.
+     */
+    logLevel 'INFO'
+
+    /**
+     * Application server to use. Possible application servers are 'payara', 'jetty'.
+     */
+    server 'payara'
+
+    /**
+     * Should application be run in debug mode. When running in production set this to true.
+     */
+    debug true
+    
+    /**
+     * The port the debugger listens to.
+     */
+    debugPort 8000
+    
+    /**
+     * Extra jvm args passed to the JVM running the Vaadin application.
+     */
+    jvmArgs null
+    
+    /**
+     * Should the server restart after every change.
+     */
+    serverRestart true
+    
+    /**
+     * The port the vaadin application should run on.
+     */
+    serverPort 8080
+    
+    /**
+     * Should theme be recompiled when SCSS file is changes.
+     */
+    themeAutoRecompile true
+    
+    /**
+     * Should the application be opened in a browser when it has been launched.
+     */
+    openInBrowser true
+}
+```
 
 ## vaadinSuperDevMode
 
 Run Super Development Mode for easier client widget development.
 
 ### Configurations
-* ``noserver`` - Should the internal server be used. Default *false*.
-* ``bindAddress`` - To what host or ip should development mode bind itself to. By default *localhost*.
-* ``extraArgs`` - Extra arguments passed to the code server. By default *none*.
-* ``logLevel`` - The log level. Possible levels NONE,DEBUG,TRACE,INFO. By default *INFO*.
-* ``server`` - Application server to use. Possible application servers are 'payara', 'jetty'. Default is *payara*.
-* ``debug`` - Should application be run in debug mode. When running in production set this to true. Default is *true*.
-* ``debugPort`` - The port the debugger listens to. Default is 8000.
-* ``jvmArgs`` - Extra jvm args passed to the JVM running the Vaadin application.
-* ``serverRestart`` - Should the server restart after every change. By default *true*.
-* ``serverPort`` - The port the vaadin application should run on. By default 8080.
-* ``themeAutoRecompile`` -  Should theme be recompiled when SCSS file is changes. Default is *true*.
-* ``openInBrowser`` - Should the application be opened in a browser when it has been launched. By defailt *true*.
+```groovy
+vaadinSuperDevMode {
 
+    /**
+     * Should the internal server be used.
+     */
+    noserver false
+    
+    /**
+     * To what host or ip should development mode bind itself to.
+     */
+    bindAddress 'localhost'
+    
+    /**
+     * To what port should development mode bind itself to.
+     */
+    codeServerPort 9997
+    
+    /**
+     * Extra arguments passed to the code server.
+     */
+    extraArgs null
+    
+    /**
+     * The log level. Possible levels NONE,DEBUG,TRACE,INFO.
+     */
+    logLevel 'INFO'
+    
+    /**
+     * Application server to use. Possible application servers are 'payara', 'jetty'.
+     */
+    server 'payara'
+    
+    /**
+     * Should application be run in debug mode. When running in production set this to false.
+     */
+    debug 'true'
+    
+    /**
+     * The port the debugger listens to.
+     */
+    debugPort 8000
+    
+    /**
+     * Extra jvm args passed to the JVM running the Vaadin application.
+     */
+    jvmArgs null
+    
+    /**
+     * Should the server restart after every change.
+     */
+    serverRestart true
+    
+    /**
+     * The port the vaadin application should run on.
+     */
+    serverPort 8080
+    
+    /**
+     * Should theme be recompiled when SCSS file is changes.
+     */
+    themeAutoRecompile true
+    
+    /**
+     * Should the application be opened in a browser when it has been launched.
+     */
+    openInBrowser true
+}
+```
 ## vaadinCompile
 
 Compiles Vaadin Addons and components into Javascript.
 
 ### Configurations
-* ``style`` - Compilation style. By default *OBF*.
-* ``optimize`` - Should the compilation result be optimized. By default *0*.
-* ``logging`` - Should logging be enabled. By default *true*.
-* ``logLevel`` - The log level. Possible levels NONE,DEBUG,TRACE,INFO. By default *INFO*.
-* ``localWorkers`` - Amount of local workers used when compiling. By default the amount of processors.
-* ``draftCompile`` - Should draft compile be used. By default *true*.
-* ``strict`` - Should strict compiling be used. By default *true*.
-* ``userAgent`` - What user agents (browsers should be used. By defining null all user agents are used.)
-* ``jvmArgs`` - Extra jvm arguments passed the JVM running the compiler
-* ``extraArgs`` - Extra arguments passed to the compiler
-* ``sourcePaths`` - Source paths where the compiler will look for source files. By default *['client', 'shared']*.
-* ``collapsePermutations`` - Should the compiler permutations be collapsed. By default *true*.
-* ``extraInherits`` - Extra module inherits.
-* ``gwtSdkFirstInClasspath`` - Should GWT be placed first in the classpath when compiling the widgetset. By default *true*.
-* ``outputDirectory`` - (Optional) root directory, for generated files; default is the web-app dir from the WAR plugin
-* ``widgetsetCDN`` - Use external Vaadin hosted CDN for compiling the widgetset. By default *false*.
-* ``profiler`` - Should the Vaadin client side profiler be used. By defailt *false*.
-* ``manageWidgetset`` - Should the plugin manage the widgetset (gwt.xml file). By default *true*.
-* ``widgetset`` - The widgetset to use for the project. Leave empty for a pure server side project, or to autodetect widgetset.
-* ``widgetsetGenerator`` - The widgetset generator to use.
+```groovy
+vaadinCompile {
+    
+    /**
+     * Compilation style.
+     */
+    style 'OBF'
+    
+    /**
+     * Should the compilation result be optimized.
+     */
+    optimize 0
+    
+    /**
+     * Should logging be enabled.
+     */
+    logging true
+    
+    /**
+     * The log level. Possible levels NONE,DEBUG,TRACE,INFO.
+     */
+    logLevel 'INFO'
+    
+    /**
+     * Amount of local workers used when compiling. By default the amount of processors.
+     */
+    localWorkers 2
+    
+    /**
+     * Should draft compile be used.
+     */
+    draftCompile true
+    
+    /**
+     * Should strict compiling be used.
+     */
+    strict true
+    
+    /**
+     * What user agents (browsers should be used. By defining null all user agents are used.)
+     */
+    userAgent null
+    
+    /**
+     * Extra jvm arguments passed the JVM running the compiler
+     */
+    jvmArgs null
+    
+    /**
+     * Extra arguments passed to the compiler
+     */
+    extraArgs null
+    
+    /**
+     * Source paths where the compiler will look for source files.
+     */
+    sourcePaths ['client', 'shared']
+    
+    /**
+     * Should the compiler permutations be collapsed.
+     */
+    collapsePermutations true
+    
+    /**
+     * Extra module inherits.
+     */
+    extraInherits null
+    
+    /**
+     * Should GWT be placed first in the classpath when compiling the widgetset.
+     */
+    gwtSdkFirstInClasspath true
+    
+    /**
+     * (Optional) root directory, for generated files; default is the web-app dir from the WAR plugin
+     */
+    outputDirectory 'src/main/webapp'
+    
+    /**
+     * Use external Vaadin hosted CDN for compiling the widgetset.
+     */
+    widgetsetCDN false
+    
+    /**
+     * Should the Vaadin client side profiler be used.
+     */
+    profiler false
+    
+    /**
+     * Should the plugin manage the widgetset (gwt.xml file).
+     */
+    manageWidgetset true
+    
+    /**
+     * The widgetset to use for the project. Leave empty for a pure server side project, or to autodetect widgetset.
+     */
+    widgetset null
+    
+    /**
+     * The widgetset generator to use. Use the FQN of the generator class.
+     */
+    widgetsetGenerator null
+}
+```
 
 ## vaadinThemeCompile
 
 Compiles a Vaadin SASS theme into CSS.
 
 ### Configurations
-* ``compiler`` - The SASS compiler to use. *vaadin*,*compass* and *libsass* are available. *vaadin* is default.
-* ``themesDirectory`` - Root directory for themes. By default *src/main/webapp/VAADIN/themes*
+```groovy
+vaadinThemeCompile {
+    
+    /**
+     * The SASS compiler to use. *vaadin*,*compass* and *libsass* are available.
+     */
+    compiler 'vaadin'
+    
+    /**
+     * Root directory for themes.
+     */
+    themesDirectory 'src/main/webapp/VAADIN/themes'
+    
+    /**
+     * Should the theme be compressed
+     */
+     compress true
+}
+```
 
 ## vaadinRun
 
@@ -177,15 +428,55 @@ Runs the Vaadin application on the application server.
 * ``nobrowser`` - Do not open browser after server has started. By default *true*.
 
 ### Configurations
-* ``server`` - Application server to use. Possible application servers are 'payara', 'jetty'. Default is *payara*.
-* ``debug`` - Should application be run in debug mode. When running in production set this to true. Default is *true*.
-* ``debugPort`` - The port the debugger listens to. Default is 8000.
-* ``jvmArgs`` - Extra jvm args passed to the JVM running the Vaadin application.
-* ``serverRestart`` - Should the server restart after every change. By default *true*.
-* ``serverPort`` - The port the vaadin application should run on. By default 8080.
-* ``themeAutoRecompile`` -  Should theme be recompiled when SCSS file is changes. Default is *true*.
-* ``openInBrowser`` - Should the application be opened in a browser when it has been launched. By defailt *true*.
-* ``classesDir`` - The directory where the compiled application classes are located. Default is project.sourceSets.main.output.classesDir.
+```groovy
+vaadinRun {
+    
+    /**
+     * Application server to use. Possible application servers are 'payara', 'jetty'.
+     */
+    server 'payara'
+    
+    /**
+     * Should application be run in debug mode. When running in production set this to true.
+     */
+    debug true
+    
+    /**
+     * The port the debugger listens to.
+     */
+    debugPort 8000
+    
+    /**
+     * Extra jvm args passed to the JVM running the Vaadin application.
+     */
+    jvmArgs null
+    
+    /**
+     * Should the server restart after every change.
+     */
+    serverRestart true
+    
+    /**
+     * The port the vaadin application should run on.
+     */
+    serverPort 8080
+    
+    /**
+     * Should theme be recompiled when SCSS file is changes.
+     */
+    themeAutoRecompile true
+    
+    /**
+     * Should the application be opened in a browser when it has been launched.
+     */
+    openInBrowser true
+    
+    /**
+     * The directory where the compiled application classes are located.
+     */
+    classesDir project.sourceSets.main.output.classesDir
+}
+```
 
 ## vaadinAddons
 
@@ -199,27 +490,89 @@ Search for addons in the Vaadin Directory.
 ## vaadinTestbench
 
 ### Configurations
-* ``enabled`` - Should Testbench be enabled when running tests. Default is *false*.
-* ``version`` - What version of testbench should be used. Default is *3.+*
-* ``runApplication`` - Should the application be run before tests are run. Default is *true*.
+```groovy
+vaadinTestbench {
+    
+    /**
+     * Should Testbench be enabled when running tests.
+     */
+    enabled false
+
+    /**
+     * What version of testbench should be used.
+     */
+    version '3.+'
+
+    /**
+     * Should the application be run before tests are run.
+     */
+    runApplication true
+}
+```
 
 ## vaadinTestbenchHub
 
 ### Configurations
-* ``enabled`` - Should the testbench hub be enabled when tests are run. Default is *false*.
-* ``host`` - The host the hub should be run on. Default is *'localhost'*
-* ``port`` - The port the hub should be run on. Default is *4444*.
+```groovy
+vaadinTestbenchHub {
+
+    /**
+     * Should the testbench hub be enabled when tests are run.
+     */
+    enabled false
+
+    /**
+     * The host the hub should be run on.
+     */
+    host 'localhost'
+
+    /**
+     * The port the hub should be run on.
+     */
+    port 4444
+}
+```
 
 ## vaadinTestbenchNode
 
 ### Configurations
-* ``enabled`` - Should the node be enabled. Default is *false*.
-* ``host`` - The hostname of the node. Default is *'localhost'*
-* ``port`` - The port of the node. Default is *4445*.
-* ``hub`` - The hub to connect to. Default is *http://localhost:4444/grid/register*.
-* ``browsers`` - TA list of browser configurations. e.g. ``browsers = [[ browserName: 'firefox', version: 3.6, 
-maxInstances: 5, platform: 'LINUX' ],...]``. See http://code.google.com/p/selenium/wiki/Grid2 for more information about available browsers and settings. 
-The browser setting will be stringified into the -browser parameter for the hub.
+```groovy
+vaadinTestbenchNode {
+    
+    /**
+     * Should the node be enabled.
+     */
+    enabled false
+    
+    /**
+     * The hostname of the node.
+     */
+    host 'localhost'
+    
+    /**
+     * The port of the node.
+     */
+    port 4445
+    
+    /**
+     * The hub to connect to.
+     */
+    hub 'http://localhost:4444/grid/register'
+    
+    /**
+     * TA list of browser configurations. 
+     * 
+     * e.g. 
+     * browsers = [[ browserName: 'firefox', version: 3.6, maxInstances: 5, platform: 'LINUX' ],...]. 
+     * 
+     * See http://code.google.com/p/selenium/wiki/Grid2 for more information about available browsers and settings. 
+     * 
+     * The browser setting will be stringified into the -browser parameter for the hub.
+     */
+    browsers []     
+}
+```
+
 
 ## vaadinAddonZip
 

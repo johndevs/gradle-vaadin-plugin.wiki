@@ -22,8 +22,8 @@ vaadinCompile {
 ```
 By default the default proxy system properties will be used. If however you want to configure them manually in the build you can also do that by adding the following:
 ```groovy
-vaadinCompile {   
-    widgetsetCDNConfig {                   
+vaadinCompile {
+    widgetsetCDNConfig {
         proxyHost '<hostname>'
         proxyScheme 'http'
         proxyPort <port>

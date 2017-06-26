@@ -49,7 +49,7 @@ To make the folder a Gradle project it needs to contain a **build.gradle** file,
 ```gradle
 // Tell Gradle to add Vaadin support
 plugins {
-  id 'fi.jasoft.plugin.vaadin' version '1.1.10'
+  id 'com.devsoap.plugin.vaadin' version '1.2.0'
 }
 ```
  
