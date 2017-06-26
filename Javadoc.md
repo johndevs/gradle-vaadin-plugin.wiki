@@ -1,0 +1,1 @@
+The latest generated Javadoc for the plugin can be found at http://johndevs.github.io/gradle-vaadin-plugin/api/

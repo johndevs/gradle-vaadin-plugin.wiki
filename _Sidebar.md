@@ -20,3 +20,4 @@
     1. [[Proxy settings]]
 1. [[Plugin development]]
     1. [[Snapshot builds]]
+    1. [[Javadoc]]
