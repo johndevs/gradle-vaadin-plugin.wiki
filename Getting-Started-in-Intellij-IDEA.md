@@ -37,7 +37,7 @@ task wrapper(type: Wrapper) {
 }
 ```
 
-That will configure the wrapper to take Gradle 3.0 into use in your project. Finally, we need to run the **wrapper** task so the new Gradle distribution is downloaded and installed into your project. To do that go to the *Gradle Projects* panel and double-click on the **wrapper** task in the *build-setup* category:
+That will configure the wrapper to take Gradle 4.0 into use in your project. Finally, we need to run the **wrapper** task so the new Gradle distribution is downloaded and installed into your project. To do that go to the *Gradle Projects* panel and double-click on the **wrapper** task in the *build-setup* category:
 
 ![Wrapper task](images/intellij-wrapper-task.png)
 
