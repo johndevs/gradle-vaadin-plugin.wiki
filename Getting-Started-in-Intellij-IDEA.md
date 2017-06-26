@@ -50,14 +50,13 @@ Now we are ready to configure the project to become a Vaadin Project!
 Open up the  **build.gradle** file, if you don't already have it open, and add the following before the group and version definitions:
 
 ```gradle
-// Tell Gradle to add Vaadin support
 plugins {
+  // Tell Gradle to add Vaadin support
   id 'com.devsoap.plugin.vaadin' version '1.2.0'
+
+  // Tell Gradle that we are working in idea  
+  id 'idea'
 }
-
-// Tell Gradle that we are working in idea
-apply plugin: 'idea'
-
 ```
 
 Then press the <img alt="Refresh button" src="images/intellij-refresh-button.png" /> -button in the *Gradle Projects** panel to initialize the project. This might take a while since all Vaadin dependencies will now get downloaded and configured for the project.
