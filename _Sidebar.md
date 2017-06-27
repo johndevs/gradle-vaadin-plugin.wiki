@@ -15,7 +15,6 @@
     1. [[Using CDI/EJB]]
     1. [[Using Spring Boot]]
     1. [[Optimizing your widgetset]]
-    1. [[Using Vaadin Testbench]]
     1. [[Compiling theme with Compass or libSass]]
     1. [[Using Vaadin CDN]]
     1. [[Using Gradle Build cache]] 
