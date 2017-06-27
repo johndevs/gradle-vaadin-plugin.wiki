@@ -15,6 +15,7 @@ vaadinCompile.widgetsetCDN = true
 If you are behind a proxy you need to enable using proxy with the CDN. To do that you need to add the following to your build.gradle:
 ```groovy
 vaadinCompile {
+    widgetsetCDN true
     widgetsetCDNConfig {
         proxyEnabled true
     }
@@ -23,6 +24,7 @@ vaadinCompile {
 By default the default proxy system properties will be used. If however you want to configure them manually in the build you can also do that by adding the following:
 ```groovy
 vaadinCompile {
+    widgetsetCDN true
     widgetsetCDNConfig {
         proxyHost '<hostname>'
         proxyScheme 'http'
