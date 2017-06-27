@@ -1,0 +1,1 @@
+To enable Gradle build cache to speed up build time considerable follow this guide https://devsoap.com/never-compile-your-widgetset-again-with-gradle-build-cache/ (external link)
