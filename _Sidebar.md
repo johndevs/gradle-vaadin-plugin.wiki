@@ -5,6 +5,8 @@
     1. [[Getting Started in Eclipse]]
     1. [[Getting Started in Intellij IDEA]]
     1. [[Converting an existing Maven project]]
+    1. [[Creating a Groovy Project]]
+    1. [[Creating a Kotlin Project]]
 1. [[Tasks and configuration DSL]]
 1. [[Using addons]]
 1. [[Debugging]]
