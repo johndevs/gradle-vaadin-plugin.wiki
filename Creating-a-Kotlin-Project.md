@@ -2,7 +2,7 @@ The plugin supports Kotlin projects natively.
 
 To get started first follow the Getting Started guides to download Gradle and setup the IDE. 
 
-To create a new groovy project you need to do the following:
+To create a new Kotlin project you need to do the following:
 
 1.  Create a new project with an empty build.gradle
 1.  Apply the needed plugins
