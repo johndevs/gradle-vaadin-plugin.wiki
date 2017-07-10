@@ -19,3 +19,5 @@ To create a new Kotlin project you need to do the following:
     }
     ```
 1. Run the ``vaadinCreateProject`` task to create a Kotlin Vaadin project.
+
+Reference : https://kotlinlang.org/docs/reference/using-gradle.html
