@@ -573,6 +573,19 @@ vaadinTestbenchNode {
 }
 ```
 
+## vaadinSpringBoot
+
+### Configurations
+```groovy
+vaadinSpringBoot {
+
+    /**
+     * The Vaadin starter version to use. This is the library found at https://vaadin.com/directory#!addon/vaadin-spring-boot
+     */
+    starterVersion '2.+'
+}
+```
+
 
 ## vaadinAddonZip
 
