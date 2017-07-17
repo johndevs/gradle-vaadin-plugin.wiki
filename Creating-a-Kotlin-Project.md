@@ -20,12 +20,13 @@ To create a new Kotlin project you need to do the following:
    ```
 1. Run the ``vaadinCreateProject`` task to create a Kotlin Vaadin project.
 
-To configure an extension property us the following syntax:
+To configure an extension property use the following syntax:
 ```groovy
 configure<VaadinPluginExtension> {
     logToConsole = true
 }
 ```
+The available extensions are: ``VaadinPluginExtension``, ``AddonExtension``, ``SpringBootExtension``, ``TestBenchExtension``, ``TestbenchHubExtension``, ``TestBenchNodeExtension``, ``WidgetsetCDNExtension``.
 
 To configure a task property use the following syntax:
 ```groovy
@@ -34,8 +35,9 @@ vaadinRun.apply {
     server = "jetty"
 }
 ```
+The available tasks are: ``BuildClassPathJar``, ``BuildJavadocJarTask``, ``BuildSourcesJarTask``, ``CompileThemeTask``, ``CompileWidgetsetTask``, ``CompressCssTask``, ``CreateAddonProjectTask``, ``CreateAddonThemeTask``, ``CreateComponentTask``, ``CreateCompositeTask``, ``CreateDesignTask``, ``CreateDirectoryZipTask``, ``CreateProjectTask``, ``CreateTestbenchTestTask``, ``CreateThemeTask``, ``CreateWidgetsetGeneratorTask``, ``DevModeTask``, ``irectorySearchTask``, ``RunTask``, ``SuperDevModeTask``, ``pdateAddonStylesTask``, ``UpdateWidgetsetTask``, ``VersionCheckTask``.
 
+For a full list of extension and task properties see [[Tasks and configuration DSL]].
 
-
-*Reference : https://kotlinlang.org/docs/reference/using-gradle.html*
+*Gradle/Kotlin Reference : https://kotlinlang.org/docs/reference/using-gradle.html*
 
