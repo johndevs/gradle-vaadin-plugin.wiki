@@ -20,4 +20,22 @@ To create a new Kotlin project you need to do the following:
     ```
 1. Run the ``vaadinCreateProject`` task to create a Kotlin Vaadin project.
 
-Reference : https://kotlinlang.org/docs/reference/using-gradle.html
+To configure an extension property us the following syntax:
+```groovy
+configure<VaadinPluginExtension> {
+    logToConsole = true
+}
+```
+
+To configure a task property use the following syntax:
+```groovy
+val vaadinRun : com.devsoap.plugin.tasks.RunTask by tasks
+vaadinRun.apply {
+    server = "jetty"
+}
+```
+
+
+
+*Reference : https://kotlinlang.org/docs/reference/using-gradle.html*
+
