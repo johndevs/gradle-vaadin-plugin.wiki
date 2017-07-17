@@ -610,3 +610,7 @@ Updates the addon.scss file listing with addons styles found in the classpath.
 ## vaadinUpdateWidgetset
 
 Updates the widgetset (gwt.xml) file with inherits found from the project classpath.
+
+## vaadinPluginVersionCheck
+
+Checks if the Vaadin plugin is up to date with the latest released version.
