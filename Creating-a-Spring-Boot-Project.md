@@ -12,3 +12,6 @@ To create a new Spring Boot project you need to do the following:
     ```
 1. Run the ``vaadinCreateProject`` task to create a Spring Boot Vaadin project.
 1. Run the project by running either ``vaadinRun`` or ``bootRun`` tasks
+
+See [Building Spring Boot Vaadin Applications With Gradle](https://devsoap.com/building-spring-boot-vaadin-applications-with-gradle/) (external link) for a older but more in-depth how-to.
+
