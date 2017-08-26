@@ -14,7 +14,6 @@
 1. [[Custom client side code]]
 1. [[Advanced]]
     1. [[Using CDI/EJB]]
-    1. [[Using Spring Boot]]
     1. [[Optimizing your widgetset]]
     1. [[Compiling theme with Compass or libSass]]
     1. [[Using Vaadin CDN]]
