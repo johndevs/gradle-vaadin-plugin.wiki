@@ -30,7 +30,7 @@ vaadin {
     /**
      * Should Push dependencies and support be added to the project.  
      */
-    push true
+    push false
     
     /**
      * Output server logs to console instead of to file. Might be useful while developing.
