@@ -305,7 +305,7 @@ vaadinCompile {
     /**
      * Should logging be enabled.
      */
-    logging true
+    logEnabled true
     
     /**
      * The log level. Possible levels NONE,DEBUG,TRACE,INFO.
