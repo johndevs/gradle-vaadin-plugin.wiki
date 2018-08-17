@@ -25,7 +25,7 @@ vaadin {
     /**
      * Defines the main source set where all source files will be generated.
      */
-    mainSourceSet sourceSets.main.java
+    mainSourceSet = sourceSets.main.java
 
     /**
      * Should Push dependencies and support be added to the project.  
