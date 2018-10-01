@@ -15,7 +15,7 @@ vaadin {
     /**
      * Should the plugin handle the Vaadin dependencies.
      */
-    manageDependencies true   //Should the plugin manage the Vaadin depencies for you. Default is true.
+    manageDependencies true   //Should the plugin manage the Vaadin dependencies for you. Default is true.
 
     /**
      * Should the plugin add repositories such as maven central and vaadin addons to the project. 
