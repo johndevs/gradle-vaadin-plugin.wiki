@@ -11,6 +11,8 @@ Browse to https://vaadin.com/directory and type a search term in the search fiel
 
 ### Using the *vaadinAddons* task
 
+[Note] This feature is currently broken due to the Directory service dropped it's REST API. In the mean time, use the vaadin.com/directory using a browser instead.
+
 The vaadin plugin comes with a gradle task to search for addons. 
 
 For example to search for a QR code addon you could search by issuing 
